@@ -6,8 +6,6 @@ description: "(And Where It Succeeds)"
 
 ### (And Where It Succeeds)
 
-[![Liam Brem's avatar](https://substackcdn.com/image/fetch/$s_!xsUi!,w_36,h_36,c_fill,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5a4e9705-3f70-4aef-9f72-cfe56427fec5_3106x3106.jpeg)](https://substack.com/@liambrem)[Liam Brem](https://substack.com/@liambrem)just nowShare
-
 ## Background
 
 
@@ -180,6 +178,4 @@ Some of the most valuable things I’ve learned in college haven’t come from p
 
 
 I don’t regret my degree at all; I’ve had many amazing professors and got to meet many amazing people along the way. However, I think there is plenty of room to be improved. It’s not my goal for this to come across as one large complaint; rather, I’m optimistic that universities will start to recognize the importance of some of the things I’ve talked about and act on it for the benefit of everyone.
-
-Share
 `;export{e as default};

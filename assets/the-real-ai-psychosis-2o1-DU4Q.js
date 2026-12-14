@@ -6,8 +6,6 @@ description: "Not much has really changed"
 
 ### Not much has really changed
 
-[![Liam Brem's avatar](https://substackcdn.com/image/fetch/$s_!xsUi!,w_36,h_36,c_fill,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5a4e9705-3f70-4aef-9f72-cfe56427fec5_3106x3106.jpeg)](https://substack.com/@liambrem)[Liam Brem](https://substack.com/@liambrem)just nowShare
-
 The term “AI Psychosis” has been around for several years at this point. It’s a bloated buzzword that has no actual meaning, but I’ve always understood it to refer to those who think AI is more intelligent than it actually is or those who outsource all of their thinking to an LLM.
 
 
@@ -37,6 +35,4 @@ AI enables you to do so much, but the people that would’ve produced something 
 
 
 The cost that you’re now spending more money to ultimately create the same amount of output (nothing).
-
-Share
 `;export{e as default};
