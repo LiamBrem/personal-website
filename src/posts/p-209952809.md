@@ -4,12 +4,6 @@ date: 2026-08-06
 description: "When the C++ standard library isn't enough"
 ---
 
-[Liam Brem](https://substack.com/profile/476691674-liam-brem)[Why Meta Built Their Own C++ Concurrency Ecosystem](https://liambrem.substack.com/p/why-meta-built-their-own-c-concurrency)When the C++ standard library isn't enough[![Liam Brem's avatar](https://substackcdn.com/image/fetch/$s_!xsUi!,w_36,h_36,c_fill,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5a4e9705-3f70-4aef-9f72-cfe56427fec5_3106x3106.jpeg)](https://substack.com/@liambrem)[Liam Brem](https://substack.com/@liambrem)Aug 06, 2026
-
----
-
-
-
 After completing an internship at Meta, one thing that really interested me was how Meta seems to have its own “version” of everything. This extends from entire internal products all the way down to C++ synchronization primitives. Here, I want to take a look at some of these primitives and compare them to their standard library counterparts.
 
 

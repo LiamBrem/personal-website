@@ -6,8 +6,6 @@ description: "aka what makes a good interview"
 
 ### aka what makes a good interview
 
-[![Liam Brem's avatar](https://substackcdn.com/image/fetch/$s_!xsUi!,w_36,h_36,c_fill,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5a4e9705-3f70-4aef-9f72-cfe56427fec5_3106x3106.jpeg)](https://substack.com/@liambrem)[Liam Brem](https://substack.com/@liambrem)just now1Share
-
 Being in college and around people recruiting for newgrad/intern SWE roles, I’ve been hearing a lot of discussion about the state of SWE interviews. In particular, since the introduction of AI-assisted interviews, across the industry, interview formats have become much less standardized.
 
 
@@ -51,9 +49,3 @@ This also gives the interviewer much more insight into how a candidate thinks. W
 
 
 I’m surprised I haven’t seen this type of interview in more places, particularly given the direction the industry is heading. As AI continues to lower the barrier to implementing software, I think the ability to reason through unfamiliar problems will become increasingly valuable. Rather than trying to reinvent technical interviews around the introduction of AI, perhaps we should be rethinking what we’re trying to measure in the first place.
-
-
-
-
-
-1Share
